@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "viafabric-mc1122",
+  "name": "ViaFabric for 1.12.2",
+  "version": "${version}",
+  "description": "${description}",
+  "license": "GPL-3.0",
+  "contact": {
+    "homepage": "https://viaversion.com/fabric",
+    "issues": "https://github.com/ViaVersion/ViaFabric/issues",
+    "sources": "https://github.com/ViaVersion/ViaFabric"
+  },
+  "environment": "*",
+  "authors": [
+    {
+      "name": "creeper123123321",
+      "contact": {
+        "homepage": "https://creeper123123321.github.io/"
+      }
+    },
+    {
+      "name": "FlorianMichael/EnZaXD",
+      "contact": {
+        "homepage": "https://github.com/FlorianMichael"
+      }
+    },
+    {
+      "name": "kennytv",
+      "contact": {
+        "homepage": "https://kennytv.eu"
+      }
+    },
+    {
+      "name": "Kichura",
+      "contact": {
+        "homepage": "https://github.com/Kichura"
+      }
+    }
+  ],
+  "entrypoints": {
+    "init": [
+      "com.viaversion.fabric.mc1122.ViaFabric"
+    ],
+    "modmenu": [
+      "com.viaversion.fabric.mc1122.compat.modmenu.ModMenuApiImpl"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.12.2",
+    "osl-entrypoints": ">=0.4.0",
+    "osl-lifecycle-events": "*"
+  },
+  "mixins": [
+    "mixins.viafabric1122.address.json",
+    "mixins.viafabric1122.gui.json",
+    "mixins.viafabric1122.debug.json",
+    "mixins.viafabric1122.pipeline.json",
+    "mixins.viafabric1122.shutdown.json"
+  ],
+  "custom": {
+    "modmenu": {
+      "parent": "viafabric"
+    }
+  }
+}

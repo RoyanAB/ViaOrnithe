@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.viaversion.fabric.mc1122.mixin.address",
+  "mixins": [
+  ],
+  "client": [
+    "client.MixinConnectScreenThread",
+    "client.MixinHandshakeC2SPacket",
+    "client.MixinServerAddress",
+    "client.MixinServerPinger"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

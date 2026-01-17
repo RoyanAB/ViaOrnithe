@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.viaversion.fabric.mc1122.mixin.debug",
+  "mixins": [
+  ],
+  "client": [
+    "client.MixinClientConnection",
+    "client.MixinClientConnectionAccessor",
+    "client.MixinClientPlayNetworkHandler",
+    "client.MixinDebugHud"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
